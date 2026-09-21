@@ -1,6 +1,6 @@
 ***Hi, I’m StraReal***
 
-I *love* contributing to **Open Source** projects (or creating *new* ones)
-Mainly a **Python coder**, but I also dabble in **HTML+CSS+JS Structures**.
-There's a project that I wish to finish bringing to life, ***Cryptic*** (public repo in my profile), a *P2P private and secure communication platform*. No central servers!
-You can find me on Discord, I've got the same name there as here!
+I mainly like starting projects that inspire me and, when I really like what I'm doing, try to get people to work with me on them.
+I usually do Python, but when needed I can also do basic HTML+CSS+JS, just to have nicer UIs.
+
+My best project so far is MathLang, a mathematical proof assistant language, which you can see all about in its repo at https://github.com/StraReal/MathLang. Go check it out!
