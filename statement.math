@@ -1,0 +1,12 @@
+import MathAxioms
+
+# I'm adding this here so hopefully my profile repository will one day be classified as a MathLang repo (if i actually make mathlang into a real thing)
+
+Hypothesis:
+    let b be Fraction = (2,1)
+    let a be Fraction = (3,5)
+
+Proof:
+    print a+b
+    print 3 into Fraction
+    print a*4
